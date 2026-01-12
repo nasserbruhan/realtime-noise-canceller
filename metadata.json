@@ -1,0 +1,7 @@
+{
+  "name": "ClearStream AI",
+  "description": "A high-performance real-time audio enhancement tool using Gemini 2.5 and Web Audio DSP to suppress background noise and improve vocal clarity for virtual meetings.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
